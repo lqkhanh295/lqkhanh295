@@ -24,7 +24,7 @@
 Name        : Lê Quốc Khánh
 Title       : Software Engineer (Backend Specialist & Distributed Systems)
 Education   : FPT University — Software Engineering (Class of 2027)
-Experience  : Software Engineering Intern @ FPT Software
+Experience  : Fullstack Developer Intern @ Hitachi Digital Services
 Focus Areas : High-Throughput Web APIs, Clean Architecture, Real-Time Telemetry & Systems Design
 Philosophy  : "Observe & deconstruct first. Structure clean boundaries. Verify from the outside in."
 ```
